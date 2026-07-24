@@ -1,0 +1,669 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "pricing": "Precios",
+    "examples": "Ejemplos",
+    "faq": "Preguntas Frecuentes",
+    "contact": "Contáctanos"
+  },
+  "footer": {
+    "copyright": "© 2024 HotCode AI, Inc. Todos los derechos reservados."
+  },
+  "hero": {
+    "badge": "Constructor Impulsado por IA",
+    "cta_primary": "Comenzar Gratis",
+    "cta_secondary": "Ver Ejemplos",
+    "headline": "Construye Cualquier Cosa con IA",
+    "mock_generate": "Generar",
+    "mock_prompt": "Crear una página de inicio para mi startup...",
+    "no_card": "No se requiere tarjeta de crédito",
+    "subheadline": "Comienza a construir con IA en minutos, sin configuración necesaria"
+  },
+  "features": {
+    "eyebrow": "Capacidades",
+    "generating": "Generando...",
+    "heading": "Características Poderosas",
+    "prompt_example": "Describe lo que quieres construir...",
+    "prompt_label": "Tu Indicación",
+    "subheading": "Todo lo que necesitas para crear proyectos increíbles"
+  },
+  "faq": {
+    "badge": "¿Preguntas?",
+    "cta": {
+      "button": "Comenzar",
+      "primary": "¿Aún Tienes Preguntas?",
+      "secondary": "Contactar Soporte",
+      "subtitle": "Comunícate con nuestro equipo para obtener ayuda personalizada",
+      "title": "Estamos Aquí para Ayudarte"
+    },
+    "empty": "No se encontraron preguntas coincidentes",
+    "eyebrow": "Preguntas Frecuentes",
+    "heading": "Preguntas Frecuentes",
+    "hero": {
+      "subtitle": "Encuentra respuestas a preguntas comunes sobre construcción con IA",
+      "title": "Centro de Ayuda"
+    },
+    "see_all": "Ver Todas las Preguntas"
+  },
+  "contact": {
+    "badge": "Ponte en Contacto",
+    "channels": {
+      "heading": "Otras Formas de Contactarnos"
+    },
+    "cta": {
+      "primary": "Enviar Mensaje",
+      "secondary": "Programar Llamada",
+      "subtitle": "Estamos aquí para ayudarte y responder cualquier pregunta que tengas.",
+      "title": "Hablemos"
+    },
+    "form": {
+      "emailLabel": "Correo Electrónico",
+      "emailPlaceholder": "tu@ejemplo.com",
+      "errorGeneral": "Algo salió mal. Por favor, inténtalo de nuevo.",
+      "errorMessage": "Error al enviar el mensaje. Por favor, verifica tu entrada.",
+      "errors": {
+        "emailInvalid": "Por favor, ingresa una dirección de correo válida.",
+        "emailRequired": "El correo electrónico es obligatorio.",
+        "messageRequired": "El mensaje es obligatorio.",
+        "messageTooShort": "El mensaje debe tener al menos 10 caracteres.",
+        "nameRequired": "El nombre es obligatorio.",
+        "subjectRequired": "Por favor, selecciona un asunto."
+      },
+      "heading": "Envíanos un Mensaje",
+      "messageLabel": "Mensaje",
+      "messagePlaceholder": "Cuéntanos más sobre tu consulta...",
+      "nameLabel": "Nombre Completo",
+      "namePlaceholder": "Tu nombre",
+      "subjectLabel": "Asunto",
+      "subjectOptions": {
+        "billing": "Facturación y Pagos",
+        "feedback": "Comentarios",
+        "general": "Consulta General",
+        "other": "Otro",
+        "partnership": "Asociación",
+        "technical": "Soporte Técnico"
+      },
+      "subjectPlaceholder": "Elige un asunto",
+      "submit": "Enviar Mensaje",
+      "submitting": "Enviando..."
+    },
+    "hero": {
+      "badge": "Contáctanos",
+      "subtitle": "¿Tienes una pregunta o estás listo para comenzar? Nos encantaría saber de ti.",
+      "title": "Estamos Aquí para Ayudarte"
+    },
+    "info": {
+      "heading": "Información de Contacto"
+    },
+    "responseTime": {
+      "body": "Generalmente respondemos dentro de 24 horas.",
+      "heading": "Tiempo de Respuesta",
+      "status": "Generalmente responde en 24 horas"
+    },
+    "social": {
+      "heading": "Conéctate Con Nosotros"
+    },
+    "success": {
+      "again": "Enviar Otro Mensaje",
+      "body": "Gracias por comunicarte con nosotros. Nos pondremos en contacto pronto.",
+      "cta": "Volver al Inicio",
+      "title": "Mensaje Enviado Exitosamente"
+    }
+  },
+  "cta": {
+    "button": "Comenzar",
+    "disclaimer": "No se requiere tarjeta de crédito",
+    "heading": "¿Listo para Construir?",
+    "no_card": "Comenzar Gratis",
+    "pricing_link": "Ver Precios",
+    "primary_btn": "Comenzar a Crear",
+    "secondary_btn": "Más Información",
+    "subheading": "Comienza a crear con IA en segundos"
+  },
+  "examples": {
+    "badge": "Ejemplos",
+    "card": {
+      "buildSimilar": "Crear Similar",
+      "featured": "Destacado",
+      "preview": "Vista Previa",
+      "promptLabel": "Indicación",
+      "useTemplate": "Usar Plantilla",
+      "viewSource": "Ver Código"
+    },
+    "cta": {
+      "badge": "¿Listo para crear?",
+      "button": "Comenzar a Crear",
+      "primary": "Crea el Tuyo",
+      "secondary": "Explorar Más",
+      "subtitle": "Elige una plantilla o comienza desde cero",
+      "title": "Convierte Ideas en Realidad"
+    },
+    "empty": {
+      "message": "No se encontraron ejemplos. Intenta ajustar tu búsqueda.",
+      "reset": "Limpiar Filtros"
+    },
+    "filter": {
+      "featured": "Solo Destacados"
+    },
+    "hero": {
+      "subtitle": "Explora lo que es posible con creación impulsada por IA",
+      "title": "Galería de Inspiración"
+    },
+    "results": {
+      "examples": "Ejemplos",
+      "of": "De",
+      "showing": "Mostrando"
+    },
+    "search": {
+      "placeholder": "Buscar ejemplos..."
+    }
+  },
+  "faq_section": {
+    "eyebrow": "Más Información",
+    "heading": "Preguntas Frecuentes",
+    "more_link": "Ver Todas las Preguntas Frecuentes"
+  },
+  "how": {
+    "eyebrow": "Cómo funciona",
+    "heading": "Tres pasos simples para lanzar",
+    "subheading": "De la idea a en vivo en menos de una hora"
+  },
+  "pricing": {
+    "badge": "Precios Flexibles",
+    "credits": {
+      "heading": "Paga mientras creas"
+    },
+    "cta": {
+      "body": "¿Listo para comenzar a crear?",
+      "heading": "Elige tu plan",
+      "primary": "Comenzar Gratis",
+      "secondary": "Ver Todos los Planes"
+    },
+    "eyebrow": "Precios",
+    "faqTeaser": {
+      "body": "¿Tienes preguntas sobre nuestros planes?",
+      "cta": "Ver Preguntas Frecuentes",
+      "heading": "¿Aún decidiendo?"
+    },
+    "footnote": "Todos los planes incluyen acceso a nivel gratuito",
+    "heading": "Precios simples y transparentes",
+    "hero": {
+      "subtitle": "Escala a tu propio ritmo",
+      "title": "Precios que crecen contigo"
+    },
+    "popularBadge": "Más popular",
+    "see_all": "Ver todas las características",
+    "subheading": "Elige el plan que se ajuste a tus necesidades"
+  },
+  "pricingPage": {
+    "badge": "Precios completos",
+    "compareHeading": "Comparar todos los planes",
+    "ctaBody": "Únete a miles de personas creando con IA",
+    "ctaHeading": "¿Listo para lanzar?",
+    "ctaPrimary": "Comienza gratis hoy",
+    "ctaSecondary": "Agendar demostración",
+    "faqHeading": "Preguntas frecuentes",
+    "heading": "Planes de precios",
+    "popular": "Más popular",
+    "subheading": "Encuentra el plan adecuado para tu proyecto",
+    "tableFeature": "Características"
+  },
+  "pricing_preview": {
+    "compare_link": "Comparar planes",
+    "eyebrow": "Precios",
+    "heading": "Precios transparentes",
+    "popular_badge": "Popular",
+    "subheading": "Comienza gratis, actualiza cuando quieras"
+  },
+  "testimonials": {
+    "eyebrow": "Lo que dicen los usuarios",
+    "heading": "Amado por creadores en todas partes"
+  },
+  "how-it-works": [
+    {
+      "number": 1,
+      "title": "Describe your vision",
+      "description": "Type a prompt like 'A SaaS landing page for a project management tool with a dark theme and pricing section.' Be as detailed or as brief as you like."
+    },
+    {
+      "number": 2,
+      "title": "AI generates your site",
+      "description": "Builder's AI engine designs the layout, writes the copy, and produces clean, component-based code — all in under 60 seconds. Preview it live before you touch a file."
+    },
+    {
+      "number": 3,
+      "title": "Export and deploy",
+      "description": "Download your project as a ready-to-run Next.js repo, or deploy to Vercel with one click. Your site is live before your coffee gets cold."
+    }
+  ],
+  "examples-carousel": [
+    {
+      "title": "Portfolio Site",
+      "category": "Portfolio",
+      "description": "A sleek personal portfolio for a UX designer with animated hero, case study grid, and contact form."
+    },
+    {
+      "title": "EV Brand Showcase",
+      "category": "Product Marketing",
+      "description": "A Tesla-inspired product landing page with full-bleed video hero, spec comparison table, and order CTA."
+    },
+    {
+      "title": "E-Commerce Storefront",
+      "category": "E-Commerce",
+      "description": "An Apple Store-style product page with image carousel, feature highlights, and add-to-cart flow."
+    }
+  ],
+  "video-tutorial": [
+    {
+      "type": "title",
+      "text": "Watch Builder in Action"
+    },
+    {
+      "type": "body",
+      "text": "See how a complete SaaS landing page goes from a single sentence to a deployed site in less than two minutes. No editing, no cuts — just Builder doing its thing."
+    },
+    {
+      "type": "video-title",
+      "text": "Build a SaaS Landing Page in 90 Seconds with Builder"
+    },
+    {
+      "type": "duration",
+      "text": "1:47"
+    },
+    {
+      "type": "caption",
+      "text": "No voiceover narration — just the live Builder interface from prompt to deploy."
+    },
+    {
+      "type": "cta",
+      "text": "Watch the full tutorial"
+    }
+  ],
+  "pricing-preview": [
+    {
+      "name": "Free",
+      "credits": "50 credits/mo",
+      "price": "$0",
+      "features": [
+        "50 generation credits",
+        "Live preview",
+        "Export to ZIP",
+        "Community support",
+        "Watermarked output"
+      ],
+      "cta": "Get Started Free",
+      "isPopular": false
+    },
+    {
+      "name": "Starter",
+      "credits": "100 credits/mo",
+      "price": "$10/mo",
+      "features": [
+        "100 generation credits",
+        "Live preview",
+        "Export to ZIP + GitHub push",
+        "Email support",
+        "No watermark"
+      ],
+      "cta": "Start Building",
+      "isPopular": false
+    },
+    {
+      "name": "Pro",
+      "credits": "250 credits/mo",
+      "price": "$23/mo",
+      "features": [
+        "250 generation credits",
+        "Live preview",
+        "Export to ZIP + GitHub push",
+        "One-click Vercel deploy",
+        "Priority support",
+        "Custom domain"
+      ],
+      "cta": "Go Pro",
+      "isPopular": true
+    },
+    {
+      "name": "Scale",
+      "credits": "500 credits/mo",
+      "price": "$42/mo",
+      "features": [
+        "500 generation credits",
+        "All Pro features",
+        "Team seats (up to 5)",
+        "API access",
+        "Dedicated support"
+      ],
+      "cta": "Scale Up",
+      "isPopular": false
+    }
+  ],
+  "pricing-hero": [
+    {
+      "text": "Credits never expire — use them at your own pace"
+    },
+    {
+      "text": "All plans include full code export and live preview"
+    },
+    {
+      "text": "Upgrade instantly and credits top up immediately"
+    }
+  ],
+  "pricing-cards": [
+    {
+      "name": "Free",
+      "credits": "50 credits/mo",
+      "price": "$0",
+      "priceNote": "forever",
+      "features": [
+        "AI website generation",
+        "Live preview",
+        "HTML/CSS/JS export",
+        "Community support",
+        "1 active project"
+      ],
+      "cta": "Start for Free",
+      "isPopular": false
+    },
+    {
+      "name": "Starter",
+      "credits": "100 credits/mo",
+      "price": "$10",
+      "priceNote": "per month",
+      "features": [
+        "Everything in Free",
+        "Next.js and React export",
+        "Full-stack scaffolding",
+        "Email support",
+        "5 active projects",
+        "Priority generation queue"
+      ],
+      "cta": "Get Starter",
+      "isPopular": false
+    },
+    {
+      "name": "Pro",
+      "credits": "250 credits/mo",
+      "price": "$23",
+      "priceNote": "per month",
+      "features": [
+        "Everything in Starter",
+        "Custom domain hints",
+        "Component-level regeneration",
+        "API access (beta)",
+        "20 active projects",
+        "Priority email support"
+      ],
+      "cta": "Get Pro",
+      "isPopular": true
+    },
+    {
+      "name": "Agency",
+      "credits": "500 credits/mo",
+      "price": "$42",
+      "priceNote": "per month",
+      "features": [
+        "Everything in Pro",
+        "Team workspace (up to 5 seats)",
+        "White-label export option",
+        "Dedicated Slack support",
+        "Unlimited active projects",
+        "Early access to new features"
+      ],
+      "cta": "Get Agency",
+      "isPopular": false
+    }
+  ],
+  "pricing-faq": [
+    {
+      "question": "What is a credit?",
+      "answer": "One credit equals one AI generation request. Generating a full website from a prompt uses 1 credit. Regenerating a single section or component uses 0.25 credits."
+    },
+    {
+      "question": "Do unused credits roll over?",
+      "answer": "Credits reset at the start of each billing cycle and do not roll over. However, credits on the Free plan never expire as long as your account is active."
+    },
+    {
+      "question": "Can I upgrade or downgrade mid-cycle?",
+      "answer": "Yes. You can change your plan at any time. Upgrades take effect immediately and your credit balance is topped up pro-rata. Downgrades apply at the next billing date."
+    },
+    {
+      "question": "What export formats are included?",
+      "answer": "All paid plans include HTML/CSS/JS, React, and Next.js 14 App Router exports. The Agency plan additionally supports custom component naming conventions for white-label delivery."
+    },
+    {
+      "question": "Is there a refund policy?",
+      "answer": "We offer a 7-day money-back guarantee on your first paid subscription. If Builder doesn't work for you, contact us within 7 days of your first charge and we'll refund in full."
+    },
+    {
+      "question": "Do you offer discounts for students or non-profits?",
+      "answer": "Yes. Students with a valid .edu email and registered non-profits receive 40% off any paid plan. Reach out via the Contact page to apply."
+    },
+    {
+      "question": "What happens when I run out of credits?",
+      "answer": "Your projects remain accessible and you can still view and export previously generated code. Generation is paused until your cycle resets or you upgrade your plan."
+    },
+    {
+      "question": "Is there a free trial for paid plans?",
+      "answer": "The Free plan itself acts as a permanent trial. You can explore the full generation experience with 50 credits before committing to a paid tier."
+    }
+  ],
+  "examples-hero": [
+    {
+      "type": "badge",
+      "text": "AI-Generated Showcase"
+    },
+    {
+      "type": "subheadline",
+      "text": "From personal portfolios to full product pages — Builder turns your words into production-ready websites instantly."
+    }
+  ],
+  "examples-grid": [
+    {
+      "title": "Personal Portfolio",
+      "category": "Portfolio",
+      "description": "A sleek, dark-mode developer portfolio with animated hero, skills grid, project cards, and contact form."
+    },
+    {
+      "title": "Tesla Landing Page",
+      "category": "Product",
+      "description": "A cinematic full-bleed product page inspired by Tesla's minimalist aesthetic, featuring a hero video section, specs table, and order CTA."
+    },
+    {
+      "title": "Apple Store Clone",
+      "category": "E-Commerce",
+      "description": "A polished e-commerce storefront with product grid, sticky cart, and smooth category filtering — pixel-perfect glassmorphism style."
+    },
+    {
+      "title": "SaaS Dashboard",
+      "category": "SaaS",
+      "description": "A modern analytics dashboard landing page with feature highlights, pricing table, and animated stat counters."
+    },
+    {
+      "title": "Restaurant Website",
+      "category": "Hospitality",
+      "description": "A warm, inviting restaurant site with hero imagery, menu accordion, reservation form, and Google Maps embed."
+    },
+    {
+      "title": "Creative Agency",
+      "category": "Agency",
+      "description": "A bold, scroll-driven agency site with full-screen sections, animated text reveals, team cards, and a case studies carousel."
+    },
+    {
+      "title": "Fitness App Landing",
+      "category": "Mobile App",
+      "description": "A high-energy app landing page with gradient hero, feature icons, testimonials, and App Store / Google Play CTAs."
+    },
+    {
+      "title": "Blog and Magazine",
+      "category": "Blog",
+      "description": "A clean editorial layout with featured article hero, category filters, article cards, and newsletter signup."
+    },
+    {
+      "title": "Real Estate Listings",
+      "category": "Real Estate",
+      "description": "A property search page with filterable listing cards, map view toggle, and detailed property modal."
+    },
+    {
+      "title": "Wedding Invitation",
+      "category": "Event",
+      "description": "An elegant, animated wedding microsite with RSVP form, venue map, countdown timer, and photo gallery."
+    },
+    {
+      "title": "NFT Marketplace",
+      "category": "Web3",
+      "description": "A futuristic marketplace UI with wallet connect prompt, trending NFT grid, creator profiles, and bid history."
+    },
+    {
+      "title": "Startup Launch Page",
+      "category": "Startup",
+      "description": "A coming-soon page with animated countdown, email waitlist form, founder quote, and social proof logos."
+    }
+  ],
+  "faq-accordion": [
+    {
+      "question": "What is Builder by HotCode?",
+      "answer": "Builder is an AI-powered website generator that turns a plain-text description of your project into a fully functional, production-ready website in under 60 seconds. No design skills or coding experience required."
+    },
+    {
+      "question": "How does the credit system work?",
+      "answer": "Every website generation consumes credits from your plan. The Free plan includes 50 credits per month. Paid plans start at $10/mo for 100 credits and scale up to 500 credits on the $42/mo plan. Unused credits do not roll over to the next billing period."
+    },
+    {
+      "question": "What kind of code does Builder produce?",
+      "answer": "Builder outputs clean, modern code using Next.js, TypeScript, and Tailwind CSS. Every project is structured for the App Router, follows accessibility best practices, and is ready to deploy to Vercel, Netlify, or any Node.js host with zero modifications."
+    },
+    {
+      "question": "Can I edit the generated code?",
+      "answer": "Absolutely. After generation you can download the full source code as a ZIP archive and open it in any editor. The code is human-readable, well-commented, and follows standard conventions so you can extend it freely."
+    },
+    {
+      "question": "What does 'production-ready' actually mean?",
+      "answer": "Every site Builder generates includes proper meta tags and Open Graph data for SEO, responsive layouts for mobile and desktop, accessible markup (WCAG 2.1 AA), optimised images, and a Lighthouse performance score above 90 out of the box."
+    },
+    {
+      "question": "Is there a free plan?",
+      "answer": "Yes. The Free plan gives you 50 credits every month with no credit card required. You can generate multiple websites, preview them live, and export the code — all at no cost."
+    },
+    {
+      "question": "How do I deploy my generated website?",
+      "answer": "Download your project ZIP, unzip it, run npm install and npm run build, and push to your preferred host. Builder also provides one-click Vercel deployment links directly from the preview screen."
+    },
+    {
+      "question": "Does Builder support full-stack features like databases and APIs?",
+      "answer": "Builder can scaffold full-stack Next.js projects including API routes, server actions, and database schema files (Prisma + PostgreSQL). Complex backend logic may require manual configuration after export."
+    },
+    {
+      "question": "Can I generate multiple pages in one project?",
+      "answer": "Yes. Describe a multi-page site in your prompt and Builder will generate all pages, shared layouts, and navigation automatically."
+    },
+    {
+      "question": "What happens if I run out of credits mid-month?",
+      "answer": "You can upgrade your plan at any time from the Pricing page and your new credits are available immediately. Alternatively, you can wait for your monthly reset or purchase a one-time credit top-up."
+    },
+    {
+      "question": "Is my generated code private?",
+      "answer": "Yes. Your projects and generated code are private to your account by default. You can optionally make a project public to share a live preview link with clients or collaborators."
+    },
+    {
+      "question": "Which frameworks and technologies does Builder support?",
+      "answer": "Currently Builder generates Next.js 14 (App Router) projects with TypeScript and Tailwind CSS. Support for SvelteKit, Astro, and plain HTML/CSS exports is on the roadmap."
+    },
+    {
+      "question": "How accurate is the AI to my description?",
+      "answer": "Builder uses a fine-tuned large language model trained specifically on high-quality web projects. For best results, be specific: mention the industry, desired sections, colour preferences, and any key features. You can regenerate or refine with follow-up prompts."
+    },
+    {
+      "question": "Do you offer refunds?",
+      "answer": "If you're unsatisfied with a paid plan within the first 7 days and have used fewer than 20% of your credits, contact our support team for a full refund. See our Terms of Service for full details."
+    },
+    {
+      "question": "How do I contact support?",
+      "answer": "You can reach the Builder team via the Contact Us page, by emailing support@hotcode.ai, or by opening a chat from within your dashboard. We typically respond within one business day."
+    }
+  ],
+  "contact-hero": [
+    {
+      "type": "sales",
+      "text": "Sales inquiries — find the right plan for your team or agency"
+    },
+    {
+      "type": "support",
+      "text": "Technical support — get unstuck fast with help from our engineers"
+    },
+    {
+      "type": "partnership",
+      "text": "Partnership opportunities — integrations, affiliates, and co-marketing"
+    }
+  ],
+  "contact-form": [
+    {
+      "field": "name",
+      "label": "Full Name",
+      "placeholder": "e.g. Alex Rivera",
+      "required": true
+    },
+    {
+      "field": "email",
+      "label": "Email Address",
+      "placeholder": "e.g. alex@yourcompany.com",
+      "required": true
+    },
+    {
+      "field": "subject",
+      "label": "Subject",
+      "placeholder": "e.g. Pricing question, Partnership inquiry, Bug report",
+      "required": true
+    },
+    {
+      "field": "message",
+      "label": "Message",
+      "placeholder": "Tell us how we can help. The more detail you share, the faster we can assist.",
+      "required": true
+    },
+    {
+      "field": "submit",
+      "label": "Send Message",
+      "placeholder": "",
+      "required": false
+    }
+  ],
+  "contact-info": [
+    {
+      "type": "email",
+      "label": "Email",
+      "value": "hello@hotcode.ai",
+      "note": "General inquiries and support"
+    },
+    {
+      "type": "support",
+      "label": "Support",
+      "value": "support@hotcode.ai",
+      "note": "Technical issues and bug reports"
+    },
+    {
+      "type": "partnerships",
+      "label": "Partnerships",
+      "value": "partners@hotcode.ai",
+      "note": "Affiliate, agency, and integration deals"
+    },
+    {
+      "type": "twitter",
+      "label": "Twitter / X",
+      "value": "@HotCodeAI",
+      "note": "Quick questions and product updates"
+    },
+    {
+      "type": "discord",
+      "label": "Discord Community",
+      "value": "discord.gg/hotcode",
+      "note": "Chat with the team and other builders in real time"
+    },
+    {
+      "type": "response",
+      "label": "Response time",
+      "value": "Within 24 hours",
+      "note": "We aim to reply within 24 hours on business days"
+    }
+  ]
+}
